@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_task"
+        android:shortcutId="new_task"
+        android:shortcutShortLabel="@string/sc_new_task">
+        <intent
+            android:action="com.commandcentre.app.NEW_TASK"
+            android:targetClass="com.commandcentre.app.MainActivity"
+            android:targetPackage="com.commandcentre.app" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_note"
+        android:shortcutId="new_note"
+        android:shortcutShortLabel="@string/sc_new_note">
+        <intent
+            android:action="com.commandcentre.app.NEW_NOTE"
+            android:targetClass="com.commandcentre.app.MainActivity"
+            android:targetPackage="com.commandcentre.app" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_mic"
+        android:shortcutId="voice_note"
+        android:shortcutShortLabel="@string/sc_voice_note">
+        <intent
+            android:action="com.commandcentre.app.VOICE_NOTE"
+            android:targetClass="com.commandcentre.app.MainActivity"
+            android:targetPackage="com.commandcentre.app" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_timer"
+        android:shortcutId="focus"
+        android:shortcutShortLabel="@string/sc_focus">
+        <intent
+            android:action="com.commandcentre.app.FOCUS"
+            android:targetClass="com.commandcentre.app.MainActivity"
+            android:targetPackage="com.commandcentre.app" />
+    </shortcut>
+</shortcuts>
